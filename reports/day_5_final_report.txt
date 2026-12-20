@@ -1,0 +1,49 @@
+DAY 5 - UNSUPERVISED LEARNING AND HOTSPOT DETECTION
+
+HISTORICAL DATA PREPARATION
+Eligible monthly records: 935
+Common historical months: 18
+Comparable records: 180
+Monitoring stations: 10
+Seasonal clustering features: 4
+
+K-MEANS CLUSTERING
+Optimal K: 2
+Silhouette score: 0.4061
+PCA explained variance: 87.34%
+
+CLUSTER STABILITY
+Random seed stability: 1.0000
+Historical month stability: 0.9558
+Identical month experiments: 16/18
+
+HISTORICAL HOTSPOTS
+Bawana
+Rohini
+Anand Vihar
+
+2027 PROJECTED HOTSPOTS
+Persistent hotspots: 3
+Emerging hotspots: 0
+Reduced relative risk category: 0
+Relatively lower pollution stations: 7
+
+GEOGRAPHICAL VISUALIZATION
+Historical hotspot map generated.
+2027 projected hotspot map generated.
+Hotspot comparison map generated.
+Map provider: Esri World Street Map.
+CARTO API key and OpenStreetMap access issues addressed.
+
+LIMITATIONS
+Only 10 monitoring stations are available.
+Clustering is exploratory.
+Historical seasonal coverage is incomplete.
+Two historical month exclusions changed cluster membership.
+Balanced PM2.5 is not a true annual average.
+Relatively lower pollution does not mean safe air quality.
+2027 hotspots are projections, not confirmed conditions.
+Map backgrounds depend on external tile availability.
+Station labels may overlap at lower zoom levels.
+
+STATUS: DAY 5 DEVELOPMENT COMPLETED

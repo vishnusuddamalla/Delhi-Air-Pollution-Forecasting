@@ -1,0 +1,91 @@
+Station,Year,Available_Hours,Expected_Hours,Coverage_%,Status
+"Alipur, Delhi - DPCC",2017,0,8760,0.0,Before first observation
+"Alipur, Delhi - DPCC",2018,1094,8760,12.49,Success
+"Alipur, Delhi - DPCC",2019,8267,8760,94.37,Success
+"Alipur, Delhi - DPCC",2020,8312,8784,94.63,Success
+"Alipur, Delhi - DPCC",2021,8365,8760,95.49,Success
+"Alipur, Delhi - DPCC",2022,8501,8760,97.04,Success
+"Alipur, Delhi - DPCC",2023,8343,8760,95.24,Success
+"Alipur, Delhi - DPCC",2024,8559,8784,97.44,Success
+"Alipur, Delhi - DPCC",2025,8499,8760,97.02,Success
+"Anand Vihar, Delhi - DPCC",2017,4837,8760,55.22,Success
+"Anand Vihar, Delhi - DPCC",2018,7036,8760,80.32,Success
+"Anand Vihar, Delhi - DPCC",2019,8408,8760,95.98,Success
+"Anand Vihar, Delhi - DPCC",2020,7449,8784,84.8,Success
+"Anand Vihar, Delhi - DPCC",2021,8083,8760,92.27,Success
+"Anand Vihar, Delhi - DPCC",2022,8548,8760,97.58,Success
+"Anand Vihar, Delhi - DPCC",2023,8009,8760,91.43,Success
+"Anand Vihar, Delhi - DPCC",2024,7250,8784,82.54,Success
+"Anand Vihar, Delhi - DPCC",2025,8144,8760,92.97,Success
+"Ashok Vihar, Delhi - DPCC",2017,0,8760,0.0,Before first observation
+"Ashok Vihar, Delhi - DPCC",2018,7858,8760,89.7,Success
+"Ashok Vihar, Delhi - DPCC",2019,8673,8760,99.01,Success
+"Ashok Vihar, Delhi - DPCC",2020,8045,8784,91.59,Success
+"Ashok Vihar, Delhi - DPCC",2021,8214,8760,93.77,Success
+"Ashok Vihar, Delhi - DPCC",2022,8372,8760,95.57,Success
+"Ashok Vihar, Delhi - DPCC",2023,7888,8760,90.05,Success
+"Ashok Vihar, Delhi - DPCC",2024,8619,8784,98.12,Success
+"Ashok Vihar, Delhi - DPCC",2025,8585,8760,98.0,Success
+"Bawana, Delhi - DPCC",2017,0,8760,0.0,Before first observation
+"Bawana, Delhi - DPCC",2018,4314,8760,49.25,Success
+"Bawana, Delhi - DPCC",2019,8646,8760,98.7,Success
+"Bawana, Delhi - DPCC",2020,8294,8784,94.42,Success
+"Bawana, Delhi - DPCC",2021,8460,8760,96.58,Success
+"Bawana, Delhi - DPCC",2022,8636,8760,98.58,Success
+"Bawana, Delhi - DPCC",2023,8345,8760,95.26,Success
+"Bawana, Delhi - DPCC",2024,8606,8784,97.97,Success
+"Bawana, Delhi - DPCC",2025,8560,8760,97.72,Success
+"Chandni Chowk, Delhi - IITM",2017,0,8760,0.0,Before first observation
+"Chandni Chowk, Delhi - IITM",2018,0,8760,0.0,Before first observation
+"Chandni Chowk, Delhi - IITM",2019,0,8760,0.0,Before first observation
+"Chandni Chowk, Delhi - IITM",2020,1103,8784,12.56,Success
+"Chandni Chowk, Delhi - IITM",2021,7743,8760,88.39,Success
+"Chandni Chowk, Delhi - IITM",2022,4513,8760,51.52,Success
+"Chandni Chowk, Delhi - IITM",2023,2387,8760,27.25,Success
+"Chandni Chowk, Delhi - IITM",2024,3434,8784,39.09,Success
+"Chandni Chowk, Delhi - IITM",2025,7222,8760,82.44,Success
+"DTU, Delhi - CPCB",2017,6854,8760,78.24,Success
+"DTU, Delhi - CPCB",2018,8186,8760,93.45,Success
+"DTU, Delhi - CPCB",2019,8312,8760,94.89,Success
+"DTU, Delhi - CPCB",2020,8318,8784,94.69,Success
+"DTU, Delhi - CPCB",2021,7576,8760,86.48,Success
+"DTU, Delhi - CPCB",2022,7144,8760,81.55,Success
+"DTU, Delhi - CPCB",2023,8054,8760,91.94,Success
+"DTU, Delhi - CPCB",2024,8254,8784,93.97,Success
+"DTU, Delhi - CPCB",2025,8348,8760,95.3,Success
+"ITO, Delhi - CPCB",2017,7019,8760,80.13,Success
+"ITO, Delhi - CPCB",2018,7815,8760,89.21,Success
+"ITO, Delhi - CPCB",2019,8403,8760,95.92,Success
+"ITO, Delhi - CPCB",2020,7792,8784,88.71,Success
+"ITO, Delhi - CPCB",2021,7499,8760,85.61,Success
+"ITO, Delhi - CPCB",2022,8454,8760,96.51,Success
+"ITO, Delhi - CPCB",2023,8158,8760,93.13,Success
+"ITO, Delhi - CPCB",2024,8345,8784,95.0,Success
+"ITO, Delhi - CPCB",2025,8272,8760,94.43,Success
+"R K Puram, Delhi - DPCC",2017,7402,8760,84.5,Success
+"R K Puram, Delhi - DPCC",2018,8318,8760,94.95,Success
+"R K Puram, Delhi - DPCC",2019,7155,8760,81.68,Success
+"R K Puram, Delhi - DPCC",2020,8044,8784,91.58,Success
+"R K Puram, Delhi - DPCC",2021,8137,8760,92.89,Success
+"R K Puram, Delhi - DPCC",2022,8547,8760,97.57,Success
+"R K Puram, Delhi - DPCC",2023,8361,8760,95.45,Success
+"R K Puram, Delhi - DPCC",2024,8349,8784,95.05,Success
+"R K Puram, Delhi - DPCC",2025,8358,8760,95.41,Success
+"Rohini, Delhi - DPCC",2017,0,8760,0.0,Before first observation
+"Rohini, Delhi - DPCC",2018,7574,8760,86.46,Success
+"Rohini, Delhi - DPCC",2019,8636,8760,98.58,Success
+"Rohini, Delhi - DPCC",2020,8455,8784,96.25,Success
+"Rohini, Delhi - DPCC",2021,8586,8760,98.01,Success
+"Rohini, Delhi - DPCC",2022,8704,8760,99.36,Success
+"Rohini, Delhi - DPCC",2023,8550,8760,97.6,Success
+"Rohini, Delhi - DPCC",2024,8522,8784,97.02,Success
+"Rohini, Delhi - DPCC",2025,8636,8760,98.58,Success
+"Sirifort, Delhi - CPCB",2017,6815,8760,77.8,Success
+"Sirifort, Delhi - CPCB",2018,7582,8760,86.55,Success
+"Sirifort, Delhi - CPCB",2019,8387,8760,95.74,Success
+"Sirifort, Delhi - CPCB",2020,8375,8784,95.34,Success
+"Sirifort, Delhi - CPCB",2021,8173,8760,93.3,Success
+"Sirifort, Delhi - CPCB",2022,8128,8760,92.79,Success
+"Sirifort, Delhi - CPCB",2023,8016,8760,91.51,Success
+"Sirifort, Delhi - CPCB",2024,6199,8784,70.57,Success
+"Sirifort, Delhi - CPCB",2025,8480,8760,96.8,Success

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f9f46510fc3532194f035729ce9f9627 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="
+position: fixed;
+bottom: 30px;
+left: 30px;
+z-index: 9999;
+background-color: white;
+padding: 15px;
+border: 2px solid grey;
+border-radius: 8px;
+color: black;
+font-size: 14px;">
+<b>Historical Pollution Hotspots</b><br><br>
+<span style="color:red;">●</span> Higher Pollution<br>
+<span style="color:blue;">●</span> Relatively Lower Pollution
+</div>
+    
+            <div class="folium-map" id="map_f9f46510fc3532194f035729ce9f9627" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f9f46510fc3532194f035729ce9f9627 = L.map(
+                "map_f9f46510fc3532194f035729ce9f9627",
+                {
+                    center: [28.65, 77.2],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_54810597a23bc98b54ef45247eb0ffc0 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u00a9 Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_54810597a23bc98b54ef45247eb0ffc0.addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+            var circle_marker_3ae3c7db7cb603cc948fc312f60bf3d4 = L.circleMarker(
+                [28.628624, 77.24106],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_fb528a198be74b40e13eb467d780f8d9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_39eab3cd0320d6788b74ffac6a658100 = $(`<div id="html_39eab3cd0320d6788b74ffac6a658100" style="width: 100.0%; height: 100.0%;">             <b>ITO, Delhi - CPCB</b><br>             Historical balanced PM2.5:             131.85 µg/m³<br>             Historical hotspot:             False             </div>`)[0];
+                popup_fb528a198be74b40e13eb467d780f8d9.setContent(html_39eab3cd0320d6788b74ffac6a658100);
+            
+        
+
+        circle_marker_3ae3c7db7cb603cc948fc312f60bf3d4.bindPopup(popup_fb528a198be74b40e13eb467d780f8d9)
+        ;
+
+        
+    
+    
+            circle_marker_3ae3c7db7cb603cc948fc312f60bf3d4.bindTooltip(
+                `<div>
+                     ITO
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6aa4d8cf15a9f6ec9a1ae7823e6bc812 = L.circleMarker(
+                [28.7500499, 77.1112615],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_64aef2e3e640cc018bd0689b6719b9f5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_371b70af798a2c8c12e0957e51e339a5 = $(`<div id="html_371b70af798a2c8c12e0957e51e339a5" style="width: 100.0%; height: 100.0%;">             <b>DTU, Delhi - CPCB</b><br>             Historical balanced PM2.5:             130.84 µg/m³<br>             Historical hotspot:             False             </div>`)[0];
+                popup_64aef2e3e640cc018bd0689b6719b9f5.setContent(html_371b70af798a2c8c12e0957e51e339a5);
+            
+        
+
+        circle_marker_6aa4d8cf15a9f6ec9a1ae7823e6bc812.bindPopup(popup_64aef2e3e640cc018bd0689b6719b9f5)
+        ;
+
+        
+    
+    
+            circle_marker_6aa4d8cf15a9f6ec9a1ae7823e6bc812.bindTooltip(
+                `<div>
+                     DTU
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2b9a0a09e305d46d5d36ebfe2e0fa34c = L.circleMarker(
+                [28.5504249, 77.2159377],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_18ec8c0f9c6b52eba82bb8cbfd10fba7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b442231dd9303860cba1c030b0223e02 = $(`<div id="html_b442231dd9303860cba1c030b0223e02" style="width: 100.0%; height: 100.0%;">             <b>Sirifort, Delhi - CPCB</b><br>             Historical balanced PM2.5:             123.79 µg/m³<br>             Historical hotspot:             False             </div>`)[0];
+                popup_18ec8c0f9c6b52eba82bb8cbfd10fba7.setContent(html_b442231dd9303860cba1c030b0223e02);
+            
+        
+
+        circle_marker_2b9a0a09e305d46d5d36ebfe2e0fa34c.bindPopup(popup_18ec8c0f9c6b52eba82bb8cbfd10fba7)
+        ;
+
+        
+    
+    
+            circle_marker_2b9a0a09e305d46d5d36ebfe2e0fa34c.bindTooltip(
+                `<div>
+                     Sirifort
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ebcd3e95015eddb8401cbdc49817230a = L.circleMarker(
+                [28.563262, 77.186937],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_8dabe7ef0203f52a9c0dd4a2394b1f85 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_febe8a9c9c4f6dda86372456fcf6ec46 = $(`<div id="html_febe8a9c9c4f6dda86372456fcf6ec46" style="width: 100.0%; height: 100.0%;">             <b>R K Puram, Delhi - DPCC</b><br>             Historical balanced PM2.5:             132.65 µg/m³<br>             Historical hotspot:             False             </div>`)[0];
+                popup_8dabe7ef0203f52a9c0dd4a2394b1f85.setContent(html_febe8a9c9c4f6dda86372456fcf6ec46);
+            
+        
+
+        circle_marker_ebcd3e95015eddb8401cbdc49817230a.bindPopup(popup_8dabe7ef0203f52a9c0dd4a2394b1f85)
+        ;
+
+        
+    
+    
+            circle_marker_ebcd3e95015eddb8401cbdc49817230a.bindTooltip(
+                `<div>
+                     R K Puram
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98f196cb44968efec77c9539bc6f55f1 = L.circleMarker(
+                [28.695381, 77.181665],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_5ae8874e9b3206aeb8caee69355f0fca = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_28a38d3c636a87cd49485a512c2a51be = $(`<div id="html_28a38d3c636a87cd49485a512c2a51be" style="width: 100.0%; height: 100.0%;">             <b>Ashok Vihar, Delhi - DPCC</b><br>             Historical balanced PM2.5:             143.73 µg/m³<br>             Historical hotspot:             False             </div>`)[0];
+                popup_5ae8874e9b3206aeb8caee69355f0fca.setContent(html_28a38d3c636a87cd49485a512c2a51be);
+            
+        
+
+        circle_marker_98f196cb44968efec77c9539bc6f55f1.bindPopup(popup_5ae8874e9b3206aeb8caee69355f0fca)
+        ;
+
+        
+    
+    
+            circle_marker_98f196cb44968efec77c9539bc6f55f1.bindTooltip(
+                `<div>
+                     Ashok Vihar
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_861e6c294c2fd0a3dcb9c307f73207c6 = L.circleMarker(
+                [28.732528, 77.11992],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_d11ed9f458c66439ee6c5a004e3a0c5d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_01d2037f8895d930829e7f3dcf3ddb90 = $(`<div id="html_01d2037f8895d930829e7f3dcf3ddb90" style="width: 100.0%; height: 100.0%;">             <b>Rohini, Delhi - DPCC</b><br>             Historical balanced PM2.5:             154.30 µg/m³<br>             Historical hotspot:             True             </div>`)[0];
+                popup_d11ed9f458c66439ee6c5a004e3a0c5d.setContent(html_01d2037f8895d930829e7f3dcf3ddb90);
+            
+        
+
+        circle_marker_861e6c294c2fd0a3dcb9c307f73207c6.bindPopup(popup_d11ed9f458c66439ee6c5a004e3a0c5d)
+        ;
+
+        
+    
+    
+            circle_marker_861e6c294c2fd0a3dcb9c307f73207c6.bindTooltip(
+                `<div>
+                     Rohini
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a0d7b1eb46b42eb95496f6fecd19f42 = L.circleMarker(
+                [28.7762, 77.051074],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_ae4d224ee0b219637574356c4f17e260 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4c99d09143844e992f82efd4ddffc112 = $(`<div id="html_4c99d09143844e992f82efd4ddffc112" style="width: 100.0%; height: 100.0%;">             <b>Bawana, Delhi - DPCC</b><br>             Historical balanced PM2.5:             156.53 µg/m³<br>             Historical hotspot:             True             </div>`)[0];
+                popup_ae4d224ee0b219637574356c4f17e260.setContent(html_4c99d09143844e992f82efd4ddffc112);
+            
+        
+
+        circle_marker_0a0d7b1eb46b42eb95496f6fecd19f42.bindPopup(popup_ae4d224ee0b219637574356c4f17e260)
+        ;
+
+        
+    
+    
+            circle_marker_0a0d7b1eb46b42eb95496f6fecd19f42.bindTooltip(
+                `<div>
+                     Bawana
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_098678b936d31f1127cf292793ea79ce = L.circleMarker(
+                [28.647622, 77.315809],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_d7d71515946b05ebb7479d26265da63e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f82ebd492349331345dbda011b4384ec = $(`<div id="html_f82ebd492349331345dbda011b4384ec" style="width: 100.0%; height: 100.0%;">             <b>Anand Vihar, Delhi - DPCC</b><br>             Historical balanced PM2.5:             152.80 µg/m³<br>             Historical hotspot:             True             </div>`)[0];
+                popup_d7d71515946b05ebb7479d26265da63e.setContent(html_f82ebd492349331345dbda011b4384ec);
+            
+        
+
+        circle_marker_098678b936d31f1127cf292793ea79ce.bindPopup(popup_d7d71515946b05ebb7479d26265da63e)
+        ;
+
+        
+    
+    
+            circle_marker_098678b936d31f1127cf292793ea79ce.bindTooltip(
+                `<div>
+                     Anand Vihar
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c3edb0d182bc2ad09e8709364a0f7044 = L.circleMarker(
+                [28.815329, 77.15301],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_c20cb74f191cbd8caa3057faa999157e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5e30c4d4368d5569db2b1697b4142f9a = $(`<div id="html_5e30c4d4368d5569db2b1697b4142f9a" style="width: 100.0%; height: 100.0%;">             <b>Alipur, Delhi - DPCC</b><br>             Historical balanced PM2.5:             132.31 µg/m³<br>             Historical hotspot:             False             </div>`)[0];
+                popup_c20cb74f191cbd8caa3057faa999157e.setContent(html_5e30c4d4368d5569db2b1697b4142f9a);
+            
+        
+
+        circle_marker_c3edb0d182bc2ad09e8709364a0f7044.bindPopup(popup_c20cb74f191cbd8caa3057faa999157e)
+        ;
+
+        
+    
+    
+            circle_marker_c3edb0d182bc2ad09e8709364a0f7044.bindTooltip(
+                `<div>
+                     Alipur
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_16530b92f6b9e1c570fec55a805b94f8 = L.circleMarker(
+                [28.656756, 77.227234],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f9f46510fc3532194f035729ce9f9627);
+        
+    
+        var popup_25efcbfba4fcb9492d8e73a9fad8f5a1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8902010a60844596a6dc2c715c8925f4 = $(`<div id="html_8902010a60844596a6dc2c715c8925f4" style="width: 100.0%; height: 100.0%;">             <b>Chandni Chowk, Delhi - IITM</b><br>             Historical balanced PM2.5:             117.33 µg/m³<br>             Historical hotspot:             False             </div>`)[0];
+                popup_25efcbfba4fcb9492d8e73a9fad8f5a1.setContent(html_8902010a60844596a6dc2c715c8925f4);
+            
+        
+
+        circle_marker_16530b92f6b9e1c570fec55a805b94f8.bindPopup(popup_25efcbfba4fcb9492d8e73a9fad8f5a1)
+        ;
+
+        
+    
+    
+            circle_marker_16530b92f6b9e1c570fec55a805b94f8.bindTooltip(
+                `<div>
+                     Chandni Chowk
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            map_f9f46510fc3532194f035729ce9f9627.fitBounds(
+                [[28.628624, 77.24106], [28.7500499, 77.1112615], [28.5504249, 77.2159377], [28.563262, 77.186937], [28.695381, 77.181665], [28.732528, 77.11992], [28.7762, 77.051074], [28.647622, 77.315809], [28.815329, 77.15301], [28.656756, 77.227234]],
+                {}
+            );
+        
+</script>
+</html>

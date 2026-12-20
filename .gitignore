@@ -1,0 +1,20 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw and intermediate datasets
+data/raw/
+data/processed/delhi_pm25_hourly.csv
+data/processed/ml_ready/train.parquet
+data/processed/ml_ready/validation.parquet
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,53 @@
+Check,Status
+Hourly evaluation covers 10 stations,PASS
+Monthly evaluation covers 10 stations,PASS
+Training: no duplicate station timestamps,PASS
+Training: correct one-hour forecast interval,PASS
+Training: valid target values,PASS
+Training: all required features available,PASS
+Validation: no duplicate station timestamps,PASS
+Validation: correct one-hour forecast interval,PASS
+Validation: valid target values,PASS
+Validation: all required features available,PASS
+Testing: no duplicate station timestamps,PASS
+Testing: correct one-hour forecast interval,PASS
+Testing: valid target values,PASS
+Testing: all required features available,PASS
+Training-validation chronological separation,PASS
+Validation-testing chronological separation,PASS
+No known restricted hourly features,PASS
+Monthly model uses only station and calendar features,PASS
+Monthly dataset has no duplicate station-month records,PASS
+Monthly dataset meets 80% coverage requirement,PASS
+Hybrid audit training excludes 2026 observations,PASS
+Hourly imputer medians match training-only medians,PASS
+Exactly 120 forecast records,PASS
+Forecast covers all 10 historical stations,PASS
+Forecast covers all 12 months per station,PASS
+All forecasts belong to 2027,PASS
+No duplicate forecast records,PASS
+Hybrid weights are valid,PASS
+Final model training ends before forecast year,PASS
+All 120 saved forecasts reproduced,PASS
+Forecast values are finite and nonnegative,PASS
+Saved Random Forest component reproduced,PASS
+Saved seasonal component reproduced,PASS
+Residual quantiles correctly ordered,PASS
+Lower estimates reproduced,PASS
+Upper estimates reproduced,PASS
+All uncertainty estimates are finite,PASS
+Forecast ranges contain point estimates,PASS
+Historical seasonal features reproduced,PASS
+Historical cluster labels reproduced,PASS
+Silhouette score reproduced,PASS
+Projected seasonal features reproduced,PASS
+Projected cluster labels reproduced,PASS
+Historical hotspot flags reproduced,PASS
+Projected hotspot flags reproduced,PASS
+Hotspot comparison contains 10 unique stations,PASS
+Map coordinates are valid,PASS
+Hourly model supports single-record inference,PASS
+All four model artifacts loaded successfully,PASS
+Map artifact available: historical_pollution_hotspots.html,PASS
+Map artifact available: projected_pollution_hotspots_2027.html,PASS
+Map artifact available: hotspot_comparison_2027.html,PASS

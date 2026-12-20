@@ -1,0 +1,57 @@
+
+DAY 3: SUPERVISED LEARNING AND MODEL EVALUATION
+
+NEXT-HOUR FORECASTING
+Best model: Random Forest - Enhanced
+
+Validation results:
+                       Model     MAE    RMSE     R2  MAE_Improvement_%
+    Random Forest - Enhanced 14.6405 28.1381 0.9242            11.5873
+          XGBoost - Enhanced 14.7037 28.2122 0.9238            11.2053
+        Random Forest - Base 14.7188 28.2366 0.9237            11.1146
+              XGBoost - Base 14.8197 28.4808 0.9224            10.5049
+Linear Regression - Enhanced 15.8987 30.5912 0.9105             3.9890
+    Linear Regression - Base 15.9670 30.7238 0.9097             3.5769
+        Persistence Baseline 16.5593 32.5640 0.8985             0.0000
+
+Test results:
+                   Model     MAE    RMSE     R2  MAE_Improvement_%
+    Persistence Baseline 15.3008 27.2190 0.8696             0.0000
+Random Forest - Enhanced 14.0666 24.6566 0.8930             8.0661
+
+MONTHLY FORECASTING
+Best model: Random Forest
+
+Validation results:
+            Model     MAE    RMSE     R2  MAE_Improvement_%
+    Random Forest 17.1622 26.3091 0.8780             8.6452
+          XGBoost 18.3817 27.0143 0.8714             2.1541
+Seasonal Baseline 18.7863 27.9949 0.8619             0.0000
+ Ridge Regression 35.0516 44.8043 0.6462           -86.5803
+
+Test results:
+            Model     MAE    RMSE     R2  MAE_Improvement_%
+Seasonal Baseline 17.4839 23.6654 0.7246             0.0000
+    Random Forest 11.8872 15.1916 0.8865            32.0105
+
+EXTREME POLLUTION ANALYSIS
+Threshold: 853.77 µg/m³
+
+                    observations  model_MAE  baseline_MAE
+pollution_category                                       
+Extreme                        8   278.5467      198.4262
+Non-extreme                70342    14.0366       15.2800
+
+LIMITATIONS
+- Extreme pollution prediction remains challenging.
+- Only eight extreme test observations.
+- Missing hourly observations affect feature availability.
+- Monthly forecasts rely on historical seasonal patterns.
+- Random Forest cannot reliably extrapolate long-term trends.
+- Monthly evaluation excludes low-coverage months.
+- Actual 2027 forecasting accuracy remains unknown.
+- Timezone interpretation requires care.
+- Models selected using validation data only.
+
+STATUS: Day 3 completed.
+Both forecasting models trained, evaluated and saved.

@@ -1,0 +1,31 @@
+
+DAY 2: FEATURE ENGINEERING AND DATA PREPARATION
+
+Hourly records: 781,259
+Imputed observations: 17,739
+Remaining missing PM2.5:
+55,445
+
+ML-ready records: 705,600
+Training records: 476,468
+Validation records: 158,764
+Testing records: 70,350
+
+Base model features: 29
+Enhanced model features: 37
+Monthly forecasting records: 935
+
+DECISIONS AND LIMITATIONS
+- Forward-fill limited to three hours.
+- Actual observations used as prediction targets.
+- Historical lag and rolling features generated.
+- Eight additional weather and pollutant features.
+- Chronological splitting prevents boundary leakage.
+- Missing feature preprocessing must use training data only.
+- Monthly coverage threshold: 80%.
+- Incomplete November 2026 excluded from monthly data.
+- Actual 2027 weather and pollutant values unavailable.
+- Extreme reading sensitivity requires model evaluation.
+- Timezone interpretation remains a limitation.
+
+STATUS: Day 2 feature engineering completed.

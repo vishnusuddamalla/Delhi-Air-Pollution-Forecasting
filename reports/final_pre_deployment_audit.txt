@@ -1,0 +1,150 @@
+FINAL PRE-DEPLOYMENT MODEL AUDIT
+AI-Based Air Pollution Forecasting and
+Pollution Hotspot Detection System - Delhi
+
+MODEL RELOADING
+Models loaded: 4/4
+
+HOURLY MODEL PERFORMANCE
+   Dataset  Records     MAE    RMSE     R2  Baseline_MAE  Improvement_Pct  Invalid_Predictions  Negative_Predictions
+Validation   158764 14.6405 28.1381 0.9242       16.5593          11.5873                    0                     0
+   Testing    70350 14.0666 24.6566 0.8930       15.3008           8.0661                    0                     0
+
+MONTHLY RANDOM FOREST PERFORMANCE
+   Dataset  Records     MAE    RMSE     R2  Invalid_Predictions  Negative_Predictions
+Validation      213 17.1622 26.3091 0.8780                    0                     0
+   Testing       94 11.8872 15.1916 0.8865                    0                     0
+
+2026 HYBRID MODEL EVALUATION
+            Model     MAE    RMSE     R2  Improvement_Pct
+Seasonal Baseline 15.7560 22.2483 0.7566           0.0000
+    Random Forest 14.1025 18.1841 0.8374          10.4948
+     Hybrid Model 14.2425 20.2488 0.7984           9.6058
+
+HOURLY STATION-WISE PERFORMANCE
+Station_ID  Records     MAE    RMSE     R2  Baseline_MAE  Improvement_Pct
+  site_117     6808  9.5464 22.9471 0.9036       10.6212          10.1195
+  site_118     7309 13.4761 24.9684 0.8935       15.0619          10.5286
+  site_119     7273 10.8554 22.9638 0.8794       11.8245           8.1954
+  site_124     7060 15.9993 25.8082 0.8997       17.4107           8.1065
+ site_1420     7148 13.1893 22.0834 0.9056       14.4804           8.9158
+ site_1430     7298 16.7350 26.6666 0.9043       18.4816           9.4504
+ site_1560     6865 19.2758 30.3467 0.8348       20.7111           6.9302
+  site_301     7115 18.6100 28.9593 0.8711       19.9825           6.8684
+ site_5024     6730 13.7674 21.2870 0.8981       14.8172           7.0852
+ site_5393     6744  8.9546 17.5438 0.9360        9.2875           3.5845
+
+MONTHLY STATION-WISE PERFORMANCE
+Station_ID  Records     MAE    RMSE     R2  Baseline_MAE  Improvement_Pct
+  site_117        9 16.3251 20.0301 0.7783       18.4537          11.5346
+  site_118       10 10.4116 13.0193 0.8887       11.1249           6.4121
+  site_119       10 11.6192 13.0383 0.9093       11.7477           1.0935
+  site_124        9  9.2840 12.6941 0.9361        9.2915           0.0802
+ site_1420       10 12.0975 19.5563 0.8299       12.5667           3.7340
+ site_1430       10  9.3165 13.3710 0.9243        9.8107           5.0370
+ site_1560        8 18.5694 23.4933 0.6099       22.1848          16.2970
+  site_301       10 19.9239 30.9234 0.6222       23.0237          13.4634
+ site_5024        8 11.3445 14.1157 0.8158       11.0021          -3.1123
+ site_5393       10 23.5318 29.8344 0.5839       28.3128          16.8864
+
+2027 FORECAST REPRODUCIBILITY
+Forecast records: 120
+Maximum absolute forecast difference:
+0.0000000000
+
+HOTSPOT VERIFICATION
+Historical hotspots: 3
+Projected hotspots: 3
+Silhouette score: 0.4061
+
+AUDIT CHECKS
+                                                         Check Status
+                          Hourly evaluation covers 10 stations   PASS
+                         Monthly evaluation covers 10 stations   PASS
+                     Training: no duplicate station timestamps   PASS
+                  Training: correct one-hour forecast interval   PASS
+                                 Training: valid target values   PASS
+                     Training: all required features available   PASS
+                   Validation: no duplicate station timestamps   PASS
+                Validation: correct one-hour forecast interval   PASS
+                               Validation: valid target values   PASS
+                   Validation: all required features available   PASS
+                      Testing: no duplicate station timestamps   PASS
+                   Testing: correct one-hour forecast interval   PASS
+                                  Testing: valid target values   PASS
+                      Testing: all required features available   PASS
+                  Training-validation chronological separation   PASS
+                   Validation-testing chronological separation   PASS
+                           No known restricted hourly features   PASS
+         Monthly model uses only station and calendar features   PASS
+        Monthly dataset has no duplicate station-month records   PASS
+                Monthly dataset meets 80% coverage requirement   PASS
+              Hybrid audit training excludes 2026 observations   PASS
+            Hourly imputer medians match training-only medians   PASS
+                                  Exactly 120 forecast records   PASS
+                    Forecast covers all 10 historical stations   PASS
+                     Forecast covers all 12 months per station   PASS
+                                  All forecasts belong to 2027   PASS
+                                 No duplicate forecast records   PASS
+                                      Hybrid weights are valid   PASS
+                Final model training ends before forecast year   PASS
+                            All 120 saved forecasts reproduced   PASS
+                    Forecast values are finite and nonnegative   PASS
+                      Saved Random Forest component reproduced   PASS
+                           Saved seasonal component reproduced   PASS
+                          Residual quantiles correctly ordered   PASS
+                                    Lower estimates reproduced   PASS
+                                    Upper estimates reproduced   PASS
+                          All uncertainty estimates are finite   PASS
+                       Forecast ranges contain point estimates   PASS
+                       Historical seasonal features reproduced   PASS
+                          Historical cluster labels reproduced   PASS
+                                   Silhouette score reproduced   PASS
+                        Projected seasonal features reproduced   PASS
+                           Projected cluster labels reproduced   PASS
+                           Historical hotspot flags reproduced   PASS
+                            Projected hotspot flags reproduced   PASS
+                Hotspot comparison contains 10 unique stations   PASS
+                                     Map coordinates are valid   PASS
+                 Hourly model supports single-record inference   PASS
+                  All four model artifacts loaded successfully   PASS
+    Map artifact available: historical_pollution_hotspots.html   PASS
+Map artifact available: projected_pollution_hotspots_2027.html   PASS
+          Map artifact available: hotspot_comparison_2027.html   PASS
+
+DOCUMENTED LIMITATIONS
+- Monthly Hybrid does not outperform baseline at stations: ['site_5024']
+- Leakage checks support the earlier feature reconstruction audit but do not prove the absence of every possible leakage source.
+- 2027 uncertainty ranges are indicative historical residual ranges, not guaranteed prediction intervals.
+- Hourly model underpredicted all eight extreme observations in the 2026 test set.
+- Monthly hybrid model has modest historical baseline improvement and is not consistently the best model.
+- 2026 evaluation data has previously been examined.
+- Historical hotspot clustering uses only 10 stations and incomplete seasonal coverage.
+- Actual 2027 forecasting accuracy cannot yet be measured.
+- External map tiles require network availability.
+- Streamlit installation, deployment environment and end-to-end application testing remain pending.
+
+ENVIRONMENT
+{
+    "Python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "pyarrow": "23.0.1",
+    "folium": "0.20.0"
+}
+
+FINAL AUDIT SUMMARY
+Total automated checks: 52
+Passed: 52
+Failed: 0
+Check pass rate: 100.00%
+
+STATUS: PASSED - READY FOR APPLICATION DEVELOPMENT
+
+Note:
+The audit pass rate is not ML prediction accuracy.
+Application integration and deployment testing remain pending.

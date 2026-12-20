@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f90d80081d173542cacae4595ce3fcb1 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="
+position: fixed;
+bottom: 30px;
+left: 30px;
+z-index: 9999;
+background-color: white;
+padding: 15px;
+border: 2px solid grey;
+border-radius: 8px;
+color: black;
+font-size: 14px;">
+<b>Historical vs 2027 Hotspots</b><br><br>
+<span style="color:red;">●</span> Persistent Hotspot<br>
+<span style="color:orange;">●</span> Emerging Hotspot<br>
+<span style="color:green;">●</span> Reduced Relative Risk<br>
+<span style="color:blue;">●</span> Relatively Lower Pollution<br><br>
+<i>2027 conditions are projected</i>
+</div>
+    
+            <div class="folium-map" id="map_f90d80081d173542cacae4595ce3fcb1" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f90d80081d173542cacae4595ce3fcb1 = L.map(
+                "map_f90d80081d173542cacae4595ce3fcb1",
+                {
+                    center: [28.65, 77.2],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7f0a454b4346b19ae5b61e8f7e940ac8 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u00a9 Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7f0a454b4346b19ae5b61e8f7e940ac8.addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+            var circle_marker_609465630e918163cfd95f962b562f09 = L.circleMarker(
+                [28.628624, 77.24106],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_9ba954bd152f7fa1b09175e18cee2583 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_4357cf7954b39111ddb09a4b5f63b342 = $(`<div id="html_4357cf7954b39111ddb09a4b5f63b342" style="width: 100.0%; height: 100.0%;">             <b>ITO, Delhi - CPCB</b><br><br>             Historical balanced PM2.5:             131.85 µg/m³<br>              2027 projected balanced PM2.5:             130.20 µg/m³<br>              Projected change:             -1.25%<br>              Status: Relatively Lower Pollution             </div>`)[0];
+                popup_9ba954bd152f7fa1b09175e18cee2583.setContent(html_4357cf7954b39111ddb09a4b5f63b342);
+            
+        
+
+        circle_marker_609465630e918163cfd95f962b562f09.bindPopup(popup_9ba954bd152f7fa1b09175e18cee2583)
+        ;
+
+        
+    
+    
+            circle_marker_609465630e918163cfd95f962b562f09.bindTooltip(
+                `<div>
+                     ITO
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d2ec34472dffdd0dc155149c4fd6350 = L.circleMarker(
+                [28.7500499, 77.1112615],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_5cd425a263d0e9024fd8ccc62ffc17b8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_10ee0e78013fe09c907d8300402f5f96 = $(`<div id="html_10ee0e78013fe09c907d8300402f5f96" style="width: 100.0%; height: 100.0%;">             <b>DTU, Delhi - CPCB</b><br><br>             Historical balanced PM2.5:             130.84 µg/m³<br>              2027 projected balanced PM2.5:             121.81 µg/m³<br>              Projected change:             -6.90%<br>              Status: Relatively Lower Pollution             </div>`)[0];
+                popup_5cd425a263d0e9024fd8ccc62ffc17b8.setContent(html_10ee0e78013fe09c907d8300402f5f96);
+            
+        
+
+        circle_marker_6d2ec34472dffdd0dc155149c4fd6350.bindPopup(popup_5cd425a263d0e9024fd8ccc62ffc17b8)
+        ;
+
+        
+    
+    
+            circle_marker_6d2ec34472dffdd0dc155149c4fd6350.bindTooltip(
+                `<div>
+                     DTU
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0ba66039d4708dcb0ce54b54321902ec = L.circleMarker(
+                [28.5504249, 77.2159377],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_52d1222e160ce785cb9cb4adccc40d4e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7ecd05723bc37e2438c2c876981b9858 = $(`<div id="html_7ecd05723bc37e2438c2c876981b9858" style="width: 100.0%; height: 100.0%;">             <b>Sirifort, Delhi - CPCB</b><br><br>             Historical balanced PM2.5:             123.79 µg/m³<br>              2027 projected balanced PM2.5:             124.60 µg/m³<br>              Projected change:             0.65%<br>              Status: Relatively Lower Pollution             </div>`)[0];
+                popup_52d1222e160ce785cb9cb4adccc40d4e.setContent(html_7ecd05723bc37e2438c2c876981b9858);
+            
+        
+
+        circle_marker_0ba66039d4708dcb0ce54b54321902ec.bindPopup(popup_52d1222e160ce785cb9cb4adccc40d4e)
+        ;
+
+        
+    
+    
+            circle_marker_0ba66039d4708dcb0ce54b54321902ec.bindTooltip(
+                `<div>
+                     Sirifort
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_81265f5194fa50ae1b097b48e6fb24cc = L.circleMarker(
+                [28.563262, 77.186937],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_8d42ed16f41f2091ccc0c8951bc7e9a8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_0ced0b3d9f59a235fe1e63d9159a95f4 = $(`<div id="html_0ced0b3d9f59a235fe1e63d9159a95f4" style="width: 100.0%; height: 100.0%;">             <b>R K Puram, Delhi - DPCC</b><br><br>             Historical balanced PM2.5:             132.65 µg/m³<br>              2027 projected balanced PM2.5:             130.64 µg/m³<br>              Projected change:             -1.52%<br>              Status: Relatively Lower Pollution             </div>`)[0];
+                popup_8d42ed16f41f2091ccc0c8951bc7e9a8.setContent(html_0ced0b3d9f59a235fe1e63d9159a95f4);
+            
+        
+
+        circle_marker_81265f5194fa50ae1b097b48e6fb24cc.bindPopup(popup_8d42ed16f41f2091ccc0c8951bc7e9a8)
+        ;
+
+        
+    
+    
+            circle_marker_81265f5194fa50ae1b097b48e6fb24cc.bindTooltip(
+                `<div>
+                     R K Puram
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_621f108cf2773501a3da875ab1af6114 = L.circleMarker(
+                [28.695381, 77.181665],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_d1a8951d67a06d846347bc902b78ba42 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3b81f62dbf935bebf9df4786945662c7 = $(`<div id="html_3b81f62dbf935bebf9df4786945662c7" style="width: 100.0%; height: 100.0%;">             <b>Ashok Vihar, Delhi - DPCC</b><br><br>             Historical balanced PM2.5:             143.73 µg/m³<br>              2027 projected balanced PM2.5:             135.53 µg/m³<br>              Projected change:             -5.71%<br>              Status: Relatively Lower Pollution             </div>`)[0];
+                popup_d1a8951d67a06d846347bc902b78ba42.setContent(html_3b81f62dbf935bebf9df4786945662c7);
+            
+        
+
+        circle_marker_621f108cf2773501a3da875ab1af6114.bindPopup(popup_d1a8951d67a06d846347bc902b78ba42)
+        ;
+
+        
+    
+    
+            circle_marker_621f108cf2773501a3da875ab1af6114.bindTooltip(
+                `<div>
+                     Ashok Vihar
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ebfc8660fc57fc054c6e1c19cbcf72bc = L.circleMarker(
+                [28.732528, 77.11992],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_1810a184932a6766e4764e1b209d1cd9 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_09902fccbb3a42aabe5c3aca9cc3752e = $(`<div id="html_09902fccbb3a42aabe5c3aca9cc3752e" style="width: 100.0%; height: 100.0%;">             <b>Rohini, Delhi - DPCC</b><br><br>             Historical balanced PM2.5:             154.30 µg/m³<br>              2027 projected balanced PM2.5:             143.52 µg/m³<br>              Projected change:             -6.99%<br>              Status: Persistent Hotspot             </div>`)[0];
+                popup_1810a184932a6766e4764e1b209d1cd9.setContent(html_09902fccbb3a42aabe5c3aca9cc3752e);
+            
+        
+
+        circle_marker_ebfc8660fc57fc054c6e1c19cbcf72bc.bindPopup(popup_1810a184932a6766e4764e1b209d1cd9)
+        ;
+
+        
+    
+    
+            circle_marker_ebfc8660fc57fc054c6e1c19cbcf72bc.bindTooltip(
+                `<div>
+                     Rohini
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ca1de6e683c743222ebf11d20ef80f0a = L.circleMarker(
+                [28.7762, 77.051074],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_cc505a91ed3a0161a25cca817db854a0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_0b50bd55dc6558c2bcfc2afa2b9338c3 = $(`<div id="html_0b50bd55dc6558c2bcfc2afa2b9338c3" style="width: 100.0%; height: 100.0%;">             <b>Bawana, Delhi - DPCC</b><br><br>             Historical balanced PM2.5:             156.53 µg/m³<br>              2027 projected balanced PM2.5:             144.86 µg/m³<br>              Projected change:             -7.46%<br>              Status: Persistent Hotspot             </div>`)[0];
+                popup_cc505a91ed3a0161a25cca817db854a0.setContent(html_0b50bd55dc6558c2bcfc2afa2b9338c3);
+            
+        
+
+        circle_marker_ca1de6e683c743222ebf11d20ef80f0a.bindPopup(popup_cc505a91ed3a0161a25cca817db854a0)
+        ;
+
+        
+    
+    
+            circle_marker_ca1de6e683c743222ebf11d20ef80f0a.bindTooltip(
+                `<div>
+                     Bawana
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99abfec598c4872405b6bd14ae99cfea = L.circleMarker(
+                [28.647622, 77.315809],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_158e837da08706d3a7fab841f9713a70 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_96054646519f78c1a1f0b2ecb75649cc = $(`<div id="html_96054646519f78c1a1f0b2ecb75649cc" style="width: 100.0%; height: 100.0%;">             <b>Anand Vihar, Delhi - DPCC</b><br><br>             Historical balanced PM2.5:             152.80 µg/m³<br>              2027 projected balanced PM2.5:             151.66 µg/m³<br>              Projected change:             -0.75%<br>              Status: Persistent Hotspot             </div>`)[0];
+                popup_158e837da08706d3a7fab841f9713a70.setContent(html_96054646519f78c1a1f0b2ecb75649cc);
+            
+        
+
+        circle_marker_99abfec598c4872405b6bd14ae99cfea.bindPopup(popup_158e837da08706d3a7fab841f9713a70)
+        ;
+
+        
+    
+    
+            circle_marker_99abfec598c4872405b6bd14ae99cfea.bindTooltip(
+                `<div>
+                     Anand Vihar
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e4c2f88822e3b30b6bca90269db5ffee = L.circleMarker(
+                [28.815329, 77.15301],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_2d4de6b22eae4bb58417cbb87b0f293a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_392de461a7b3d27e3acc111fa4ca2812 = $(`<div id="html_392de461a7b3d27e3acc111fa4ca2812" style="width: 100.0%; height: 100.0%;">             <b>Alipur, Delhi - DPCC</b><br><br>             Historical balanced PM2.5:             132.31 µg/m³<br>              2027 projected balanced PM2.5:             127.18 µg/m³<br>              Projected change:             -3.88%<br>              Status: Relatively Lower Pollution             </div>`)[0];
+                popup_2d4de6b22eae4bb58417cbb87b0f293a.setContent(html_392de461a7b3d27e3acc111fa4ca2812);
+            
+        
+
+        circle_marker_e4c2f88822e3b30b6bca90269db5ffee.bindPopup(popup_2d4de6b22eae4bb58417cbb87b0f293a)
+        ;
+
+        
+    
+    
+            circle_marker_e4c2f88822e3b30b6bca90269db5ffee.bindTooltip(
+                `<div>
+                     Alipur
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_55fabeba7e19a0423037f57c901d8537 = L.circleMarker(
+                [28.656756, 77.227234],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_f90d80081d173542cacae4595ce3fcb1);
+        
+    
+        var popup_b90e00b5f7cfb9808bfe4122ad4ee22f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ea3d7e607405c7f5707d892e67aec4b2 = $(`<div id="html_ea3d7e607405c7f5707d892e67aec4b2" style="width: 100.0%; height: 100.0%;">             <b>Chandni Chowk, Delhi - IITM</b><br><br>             Historical balanced PM2.5:             117.33 µg/m³<br>              2027 projected balanced PM2.5:             119.55 µg/m³<br>              Projected change:             1.89%<br>              Status: Relatively Lower Pollution             </div>`)[0];
+                popup_b90e00b5f7cfb9808bfe4122ad4ee22f.setContent(html_ea3d7e607405c7f5707d892e67aec4b2);
+            
+        
+
+        circle_marker_55fabeba7e19a0423037f57c901d8537.bindPopup(popup_b90e00b5f7cfb9808bfe4122ad4ee22f)
+        ;
+
+        
+    
+    
+            circle_marker_55fabeba7e19a0423037f57c901d8537.bindTooltip(
+                `<div>
+                     Chandni Chowk
+                 </div>`,
+                {
+  "permanent": true,
+  "direction": "right",
+  "sticky": true,
+}
+            );
+        
+    
+            map_f90d80081d173542cacae4595ce3fcb1.fitBounds(
+                [[28.628624, 77.24106], [28.7500499, 77.1112615], [28.5504249, 77.2159377], [28.563262, 77.186937], [28.695381, 77.181665], [28.732528, 77.11992], [28.7762, 77.051074], [28.647622, 77.315809], [28.815329, 77.15301], [28.656756, 77.227234]],
+                {}
+            );
+        
+</script>
+</html>
